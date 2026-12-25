@@ -1,0 +1,266 @@
+{
+    "colors":  [
+                   {
+                       "id":  "error",
+                       "value":  "#ff5449",
+                       "foreground":  "#410002",
+                       "role":  "error",
+                       "name":  "Error"
+                   },
+                   {
+                       "value":  "#383838",
+                       "id":  "outline",
+                       "name":  "Outline",
+                       "role":  "outline"
+                   },
+                   {
+                       "value":  "#2c2c2c",
+                       "role":  "outline-subtle",
+                       "id":  "outline-subtle",
+                       "name":  "Outline Subtle"
+                   },
+                   {
+                       "role":  "primary",
+                       "name":  "Primary",
+                       "foreground":  "#002113",
+                       "value":  "#10b981",
+                       "id":  "primary"
+                   },
+                   {
+                       "id":  "primary-container",
+                       "value":  "#003824",
+                       "name":  "Primary Container",
+                       "role":  "primary-container",
+                       "foreground":  "#6ffbbe"
+                   },
+                   {
+                       "role":  "primary-hover",
+                       "id":  "primary-hover",
+                       "name":  "Primary Hover",
+                       "value":  "#059669"
+                   },
+                   {
+                       "foreground":  "#281800",
+                       "id":  "secondary",
+                       "role":  "secondary",
+                       "name":  "Secondary",
+                       "value":  "#c8a97e"
+                   },
+                   {
+                       "value":  "#402d0c",
+                       "role":  "secondary-container",
+                       "name":  "Secondary Container",
+                       "id":  "secondary-container",
+                       "foreground":  "#ffddb0"
+                   },
+                   {
+                       "value":  "#1e1e1e",
+                       "id":  "surface",
+                       "foreground":  "#f5f2eb",
+                       "name":  "Surface",
+                       "role":  "surface"
+                   },
+                   {
+                       "id":  "surface-card",
+                       "value":  "#262626",
+                       "role":  "surface-card",
+                       "name":  "Surface Card"
+                   },
+                   {
+                       "role":  "surface-deep",
+                       "value":  "#141414",
+                       "name":  "Surface Deep",
+                       "id":  "surface-deep"
+                   },
+                   {
+                       "role":  "surface-hover",
+                       "id":  "surface-hover",
+                       "name":  "Surface Hover",
+                       "value":  "#2e2e2e"
+                   }
+               ],
+    "radius":  [
+                   {
+                       "value":  "6px",
+                       "name":  "DEFAULT",
+                       "id":  "DEFAULT"
+                   },
+                   {
+                       "id":  "full",
+                       "value":  "9999px",
+                       "name":  "full"
+                   },
+                   {
+                       "value":  "12px",
+                       "name":  "lg",
+                       "id":  "lg"
+                   },
+                   {
+                       "value":  "8px",
+                       "id":  "md",
+                       "name":  "md"
+                   },
+                   {
+                       "name":  "sm",
+                       "value":  "4px",
+                       "id":  "sm"
+                   },
+                   {
+                       "name":  "xl",
+                       "id":  "xl",
+                       "value":  "16px"
+                   }
+               ],
+    "surface":  {
+                    "dark":  {
+                                 "outline":  "#383838",
+                                 "foreground":  "#f5f2eb",
+                                 "onSurface":  "#f5f2eb",
+                                 "background":  "#1e1e1e"
+                             },
+                    "light":  {
+                                  "background":  "#1e1e1e",
+                                  "onSurface":  "#f5f2eb",
+                                  "foreground":  "#f5f2eb",
+                                  "outline":  "#383838"
+                              }
+                },
+    "spacing":  [
+                    {
+                        "id":  "gutter-lg",
+                        "name":  "gutter-lg",
+                        "value":  "24px"
+                    },
+                    {
+                        "value":  "16px",
+                        "id":  "gutter-md",
+                        "name":  "gutter-md"
+                    },
+                    {
+                        "id":  "gutter-sm",
+                        "name":  "gutter-sm",
+                        "value":  "8px"
+                    },
+                    {
+                        "value":  "32px",
+                        "name":  "gutter-xl",
+                        "id":  "gutter-xl"
+                    },
+                    {
+                        "value":  "4px",
+                        "id":  "gutter-xs",
+                        "name":  "gutter-xs"
+                    },
+                    {
+                        "value":  "24px",
+                        "name":  "page-margin",
+                        "id":  "page-margin"
+                    },
+                    {
+                        "id":  "section",
+                        "name":  "section",
+                        "value":  "64px"
+                    }
+                ],
+    "type":  [
+                 {
+                     "id":  "body-lg",
+                     "size":  "16px",
+                     "lineHeight":  "28px",
+                     "name":  "Body LG",
+                     "letterSpacing":  "0.15px",
+                     "weight":  400,
+                     "family":  "Plus Jakarta Sans"
+                 },
+                 {
+                     "weight":  400,
+                     "size":  "14px",
+                     "letterSpacing":  "0.15px",
+                     "lineHeight":  "24px",
+                     "id":  "body-md",
+                     "name":  "Body MD",
+                     "family":  "Plus Jakarta Sans"
+                 },
+                 {
+                     "lineHeight":  "64px",
+                     "id":  "display-lg",
+                     "size":  "56px",
+                     "letterSpacing":  "-0.5px",
+                     "name":  "Display LG",
+                     "family":  "Playfair Display",
+                     "weight":  600
+                 },
+                 {
+                     "name":  "Headline LG",
+                     "letterSpacing":  "-0.25px",
+                     "lineHeight":  "48px",
+                     "weight":  600,
+                     "id":  "headline-lg",
+                     "family":  "Playfair Display",
+                     "size":  "40px"
+                 },
+                 {
+                     "letterSpacing":  "-0.15px",
+                     "lineHeight":  "36px",
+                     "family":  "Playfair Display",
+                     "name":  "Headline MD",
+                     "id":  "headline-md",
+                     "size":  "28px",
+                     "weight":  500
+                 },
+                 {
+                     "letterSpacing":  "0px",
+                     "lineHeight":  "28px",
+                     "name":  "Headline SM",
+                     "family":  "Playfair Display",
+                     "size":  "22px",
+                     "weight":  500,
+                     "id":  "headline-sm"
+                 },
+                 {
+                     "family":  "Plus Jakarta Sans",
+                     "id":  "label-lg",
+                     "size":  "14px",
+                     "name":  "Label LG",
+                     "lineHeight":  "20px",
+                     "weight":  500,
+                     "letterSpacing":  "0.2px"
+                 },
+                 {
+                     "lineHeight":  "18px",
+                     "weight":  500,
+                     "family":  "Plus Jakarta Sans",
+                     "id":  "label-md",
+                     "size":  "13px",
+                     "letterSpacing":  "0.35px",
+                     "name":  "Label MD"
+                 },
+                 {
+                     "letterSpacing":  "0.45px",
+                     "name":  "Label SM",
+                     "weight":  500,
+                     "family":  "Plus Jakarta Sans",
+                     "id":  "label-sm",
+                     "size":  "12px",
+                     "lineHeight":  "16px"
+                 },
+                 {
+                     "lineHeight":  "26px",
+                     "family":  "Plus Jakarta Sans",
+                     "size":  "18px",
+                     "letterSpacing":  "0px",
+                     "name":  "Title LG",
+                     "weight":  600,
+                     "id":  "title-lg"
+                 },
+                 {
+                     "size":  "16px",
+                     "lineHeight":  "24px",
+                     "weight":  600,
+                     "letterSpacing":  "0px",
+                     "id":  "title-md",
+                     "family":  "Plus Jakarta Sans",
+                     "name":  "Title MD"
+                 }
+             ]
+}

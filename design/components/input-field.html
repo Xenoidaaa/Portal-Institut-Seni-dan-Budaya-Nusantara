@@ -1,0 +1,31 @@
+<!-- Canonical Stitch Component: Input Field (Forms) -->
+<!-- Source: ISBN Arts Portal Web UI / ISBN — Design System -->
+
+<!-- Variant: Text -->
+<div class="max-w-md">
+      <!-- COMPONENT: input-field-text -->
+      <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-gutter-xs">
+        <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">Judul Karya</span>
+        <input
+          type="text"
+          placeholder="Masukkan judul karya seni"
+          aria-describedby="input-field-text-1-hint"
+          class="w-full rounded bg-surface-card border border-outline px-gutter-md py-2.5 text-body-md text-on-surface placeholder:text-on-surface-muted focus:border-primary focus:ring-1 focus:ring-primary focus:outline-none transition-colors duration-state-change"
+        >
+        <span id="input-field-text-1-hint" data-design-text-token="label-md" class="font-label text-label-md text-on-surface-muted">Gunakan Bahasa Indonesia sesuai katalog pameran.</span>
+      </label>
+    </div>
+
+<!-- Variant: Search -->
+<div class="max-w-md">
+      <!-- COMPONENT: input-field-search -->
+      <label data-component-id="input-field-search" data-component-type="input-field" data-component-variant="search" class="relative block">
+        <span class="sr-only" data-design-text-token="label-md">Cari karya atau seniman</span>
+        <span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-[20px] text-on-surface-muted pointer-events-none" aria-hidden="true">search</span>
+        <input
+          type="search"
+          placeholder="Cari judul karya atau nama seniman..."
+          class="w-full rounded bg-surface-card border border-outline pl-10 pr-gutter-md py-2.5 text-body-md text-on-surface placeholder:text-on-surface-muted focus:border-primary focus:ring-1 focus:ring-primary focus:outline-none transition-colors duration-state-change"
+        >
+      </label>
+    </div>

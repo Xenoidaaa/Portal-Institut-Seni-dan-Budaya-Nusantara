@@ -1,0 +1,11 @@
+if (-not (Test-Path .gitignore)) {
+@"
+# File lokal & sensitif
+.env
+.env.*
+!.env.example
+mcp_config.json
+node_modules/
+vendor/
+"@ | Set-Content .gitignore -Encoding ascii
+}
