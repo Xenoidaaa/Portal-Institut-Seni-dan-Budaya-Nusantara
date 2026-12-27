@@ -12,6 +12,10 @@ return Application::configure(basePath: dirname(__DIR__))
         health: '/up',
     )
     ->withMiddleware(function (Middleware $middleware): void {
+        // Percayai header proxy agar skema HTTPS (X-Forwarded-Proto) dari reverse proxy Vercel terbaca benar.
+        // Batasi ke IP proxy spesifik (mis. '*' -> daftar IP) bila aplikasi suatu saat dipindah ke server origin langsung.
+        $middleware->trustProxies(at: '*');
+
         $middleware->alias([
             'admin' => EnsureUserIsAdmin::class,
         ]);

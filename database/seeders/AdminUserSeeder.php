@@ -10,15 +10,16 @@ class AdminUserSeeder extends Seeder
     /**
      * Seed satu akun admin dummy untuk pengujian lokal.
      *
-     * Kredensial dapat ditimpa melalui env ADMIN_NAME, ADMIN_EMAIL, dan ADMIN_PASSWORD.
+     * Kredensial dibaca dari config/admin.php (dapat ditimpa melalui env
+     * ADMIN_NAME, ADMIN_EMAIL, dan ADMIN_PASSWORD).
      */
     public function run(): void
     {
         User::updateOrCreate(
-            ['email' => env('ADMIN_EMAIL', 'admin@isbn.local')],
+            ['email' => config('admin.email')],
             [
-                'name' => env('ADMIN_NAME', 'Administrator ISBN'),
-                'password' => env('ADMIN_PASSWORD', 'admin12345'),
+                'name' => config('admin.name'),
+                'password' => config('admin.password'),
                 'role' => 'admin',
             ],
         );
